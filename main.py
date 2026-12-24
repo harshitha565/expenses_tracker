@@ -1,10 +1,7 @@
 from expense_manager import add_expense,view_expenses,search_expenses,delete_expense
 from reports import total_expenses,category_summary
-
 while True:
-
     print("\n===== EXPENSE TRACKER =====")
-
     print("1. Add Expense")
     print("2. View Expenses")
     print("3. Search Expense")
@@ -12,9 +9,7 @@ while True:
     print("5. Total Expenses")
     print("6. Category Summary")
     print("7. Exit")
-
     choice = input("Enter your choice: ")
-
     if choice == "1":
         add_expense()
 

@@ -1,32 +1,21 @@
 from storage import load_expenses, save_expenses
 from datetime import date
-
-
 def add_expense():
-
     expenses = load_expenses()
-
     expense_id = max(
         [expense["id"] for expense in expenses],
         default=0
-
-
     ) + 1
-
     category = input("Enter category: ")
     description = input("Enter description: ")
-
     try:
         amount = float(input("Enter amount: "))
-
         if amount <= 0:
             print("Amount must be greater than zero.")
             return
-
     except ValueError:
         print("Please enter a valid amount.")
         return
-
     expense = {
         "id": expense_id,
         "date": str(date.today()),
@@ -34,14 +23,9 @@ def add_expense():
         "description": description,
         "amount": amount
     }
-
     expenses.append(expense)
-
     save_expenses(expenses)
-
     print("Expense added successfully!")
-
-
 def view_expenses():
     expenses = load_expenses()
     if not expenses:
@@ -56,7 +40,6 @@ def view_expenses():
         print("Description  :",expense["description"])
         print("Amount       :",expense["amount"])
     print("-------------------------------------") 
-
 def search_expenses():
     expenses = load_expenses()
     if not expenses:
@@ -75,7 +58,6 @@ def search_expenses():
         found = True
     if not found:
      print("NO expenses found in this category.")  
-
 def delete_expense():
    expenses = load_expenses()
    if not expenses:

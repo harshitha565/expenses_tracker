@@ -5,5 +5,12 @@
         "category": "food",
         "description": "lunch",
         "amount": 250.0
+    },
+    {
+        "id": 2,
+        "date": "2026-12-24",
+        "category": "Food",
+        "description": "lunch",
+        "amount": 100.0
     }
 ]
